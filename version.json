@@ -1,7 +1,9 @@
 {
     "apkUrl": "https://raw.githubusercontent.com/primeprincepn/prince-study/main/PrinceStudyApp.apk",
-    "message": "Prince Study final update: PN AI chat ab smooth hai (keyboard khula rahega), progress percent sahi badhega, date sheet mein sirf 6 main paper, aur kai chhote bug fix.",
+    "message": "Prince Study update: PN AI mein History button — purane sawal-jawab ek tap par dekho, test/update message box ab premium design mein, aur chhote bug fix.",
+    "messageHi": "Prince Study अपडेट: PN AI में इतिहास बटन — पुराने सवाल-जवाब एक दबाने पर देखो, टेस्ट/अपडेट संदेश अब प्रीमियम डिज़ाइन में, और छोटे बग ठीक।",
+    "messageEn": "Prince Study update: History button in PN AI — see previous questions and answers in one tap, premium design for test/update dialogs, and small bug fixes.",
     "sizeMB": 11.0,
-    "versionCode": 20,
+    "versionCode": 22,
     "versionName": "1.0"
 }
