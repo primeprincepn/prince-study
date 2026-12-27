@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.0",
-  "apkUrl": "https://raw.githubusercontent.com/primeprincepn/prince-study/main/PrinceStudyApp.apk",
-  "message": "Prince Study final update: Animation 1 splash sound ke saath, PN AI, naye click sounds aur bada bottom box.",
-  "sizeMB": 11.0
+    "apkUrl": "https://raw.githubusercontent.com/primeprincepn/prince-study/main/PrinceStudyApp.apk",
+    "message": "Prince Study final update: PN AI chat ab smooth hai (keyboard khula rahega), progress percent sahi badhega, date sheet mein sirf 6 main paper, aur kai chhote bug fix.",
+    "sizeMB": 11.0,
+    "versionCode": 20,
+    "versionName": "1.0"
 }
