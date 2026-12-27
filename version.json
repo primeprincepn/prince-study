@@ -1,9 +1,9 @@
 {
     "apkUrl": "https://raw.githubusercontent.com/primeprincepn/prince-study/main/PrinceStudyApp.apk",
-    "message": "Prince Study update: PN AI mein History button — purane sawal-jawab ek tap par dekho, test/update message box ab premium design mein, aur chhote bug fix.",
-    "messageHi": "Prince Study अपडेट: PN AI में इतिहास बटन — पुराने सवाल-जवाब एक दबाने पर देखो, टेस्ट/अपडेट संदेश अब प्रीमियम डिज़ाइन में, और छोटे बग ठीक।",
-    "messageEn": "Prince Study update: History button in PN AI — see previous questions and answers in one tap, premium design for test/update dialogs, and small bug fixes.",
+    "message": "Prince Study update: PN AI mein ab roz 100 sawal poochh sakte ho (pehle 30 the).",
+    "messageHi": "Prince Study अपडेट: PN AI में अब रोज़ 100 सवाल पूछ सकते हो (पहले 30 थे)।",
+    "messageEn": "Prince Study update: You can now ask 100 questions a day in PN AI (was 30 before).",
     "sizeMB": 11.0,
-    "versionCode": 22,
+    "versionCode": 23,
     "versionName": "1.0"
 }
