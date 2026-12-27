@@ -1,1 +1,7 @@
-{"versionCode": 17, "versionName": "1.0", "sizeMB": 10.4, "apkUrl": "https://raw.githubusercontent.com/primeprincepn/prince-study/main/PrinceStudyApp.apk", "message": "Prince Study ka naya update aaya hai! 🚀 Naya PN logo aa gaya hai. App pehli baar khulte hi apni bhasha chuno — English, Hindi ya Hinglish."}
+{
+  "versionCode": 19,
+  "versionName": "1.0",
+  "apkUrl": "https://raw.githubusercontent.com/primeprincepn/prince-study/main/PrinceStudyApp.apk",
+  "message": "Prince Study final update: Animation 1 splash sound ke saath, PN AI, naye click sounds aur bada bottom box.",
+  "sizeMB": 11.0
+}
