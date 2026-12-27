@@ -1,9 +1,9 @@
 {
-    "apkUrl": "https://raw.githubusercontent.com/primeprincepn/prince-study/main/PrinceStudyApp.apk",
-    "message": "Prince Study update: PN AI mein ab roz 100 sawal poochh sakte ho (pehle 30 the).",
-    "messageHi": "Prince Study अपडेट: PN AI में अब रोज़ 100 सवाल पूछ सकते हो (पहले 30 थे)।",
-    "messageEn": "Prince Study update: You can now ask 100 questions a day in PN AI (was 30 before).",
-    "sizeMB": 11.0,
-    "versionCode": 23,
-    "versionName": "1.0"
+ "apkUrl": "https://raw.githubusercontent.com/primeprincepn/prince-study/main/PrinceStudyApp.apk",
+ "message": "Prince Study update: PN AI ki bhasha ab khud chuno — English, Hindi ya Hinglish. App kisi bhi bhasha mein ho, PN AI tumhari chuni bhasha mein jawab dega. Test mein 431 sawal, roz 100 AI sawal.",
+ "messageHi": "Prince Study अपडेट: PN AI की भाषा अब खुद चुनो — English, हिंदी या Hinglish। ऐप किसी भी भाषा में हो, PN AI तुम्हारी चुनी भाषा में जवाब देगा। टेस्ट में 431 सवाल, रोज़ 100 AI सवाल।",
+ "messageEn": "Prince Study update: now choose PN AI's language yourself — English, Hindi or Hinglish. Whatever the app language, PN AI will answer in the language you pick. 431 test questions, 100 AI questions a day.",
+ "sizeMB": 11.1,
+ "versionCode": 26,
+ "versionName": "1.0"
 }
