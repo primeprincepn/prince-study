@@ -1,9 +1,9 @@
 {
  "apkUrl": "https://raw.githubusercontent.com/primeprincepn/prince-study/main/PrinceStudyApp.apk",
- "message": "Prince Study update: update check ab pakka taaza version dekhega — purana cache wala masla fix. PN AI bhasha choose, test mein 431 sawal, roz 100 AI sawal.",
- "messageHi": "Prince Study अपडेट: अपडेट जाँच अब हमेशा ताज़ा संस्करण देखेगी — पुराने कैश वाला मसला ठीक। PN AI भाषा चुनो, टेस्ट में 431 सवाल, रोज़ 100 AI सवाल।",
- "messageEn": "Prince Study update: update check now always sees the fresh version — stale-cache issue fixed. Choose PN AI language, 431 test questions, 100 AI questions a day.",
+ "message": "Prince Study bug-fix update: Feedback bhejna aur pakka ho gaya, PDF zoom/page swipe smooth, test aur update download ke chhote glitch theek. PN AI, 431 test sawal aur saare PDFs waise ke waise.",
+ "messageHi": "Prince Study बग-फिक्स अपडेट: फ़ीडबैक भेजना और पक्का हो गया, PDF ज़ूम/पेज स्वाइप स्मूद, टेस्ट और अपडेट डाउनलोड के छोटे ग्लिच ठीक। PN AI, 431 टेस्ट सवाल और सारे PDF वैसे के वैसे।",
+ "messageEn": "Prince Study bug-fix update: sending Feedback is more reliable, PDF zoom/page swipe is smoother, small test and update-download glitches fixed. PN AI, 431 test questions and all PDFs unchanged.",
  "sizeMB": 11.1,
- "versionCode": 27,
+ "versionCode": 29,
  "versionName": "1.0"
 }
