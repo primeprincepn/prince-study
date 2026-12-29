@@ -1,9 +1,24 @@
 {
- "apkUrl": "https://raw.githubusercontent.com/primeprincepn/prince-study/main/PrinceStudyApp.apk",
- "message": "Prince Study update: bahut saare chhote bug fix — test ke naye sawal wala counter ab sahi reset hoga, light mode mein rang saaf, PN AI chat aur feedback aur bharosemand, PDF padhne ki jagah rotation par bachi rahegi. Phone par naam PN Class 10, andar Prince Study.",
- "messageHi": "Prince Study अपडेट: बहुत सारे छोटे बग ठीक — टेस्ट के नए सवाल वाला काउंटर अब सही रीसेट होगा, लाइट मोड में रंग साफ़, PN AI चैट और फ़ीडबैक और भरोसेमंद, PDF पढ़ने की जगह रोटेशन पर बची रहेगी। फ़ोन पर नाम PN Class 10, अंदर Prince Study।",
- "messageEn": "Prince Study update: many small bug fixes — the fresh test-question counter now resets correctly, light-mode colours are clearer, PN AI chat and feedback are more reliable, and your PDF reading place survives rotation. Phone name PN Class 10, Prince Study inside.",
- "sizeMB": 11.1,
- "versionCode": 31,
- "versionName": "1.0"
+ "versionCode": 36,
+ "versionName": "2.0",
+ "sizeMB": 12.8,
+ "apkUrl": "https://github.com/primeprincepn/prince-study/releases/download/v2.0/PrinceStudyApp.apk",
+ "message": "Prince Study Version 2 aa gaya! English + Sanskrit Prediction papers, 6 subject ke test (750 sawal), har 3 ghante naya High Chance sawal (har baar alag subject), aur PN AI mein mic se bolkar sawal likho, photo se doubt poochho.",
+ "messageHi": "Prince Study Version 2 आ गया! English + Sanskrit भविष्यवाणी पेपर, 6 विषय के टेस्ट (750 सवाल), हर 3 घंटे नया High Chance सवाल (हर बार अलग विषय), और PN AI में माइक से बोलकर सवाल लिखो, फोटो से सवाल पूछो।",
+ "messageEn": "Prince Study Version 2 is here! English + Sanskrit Prediction papers, tests for all 6 subjects (750 questions), a new High Chance question every 3 hours (a different subject each time), and in PN AI speak your question with the mic or ask from a photo.",
+ "announcement": {
+  "id": "v2-welcome-2026-12-29",
+  "title": "Version 2 Aa Gaya! 🎉",
+  "titleHi": "Version 2 आ गया! 🎉",
+  "titleEn": "Version 2 Is Here! 🎉",
+  "message": "English aur Sanskrit ke Prediction paper jud gaye, ab saare 6 subject pure hain. PN AI mein mic se bolkar sawal likh sakte ho aur photo se doubt bhi poochh sakte ho. Kuch aur add karwana ho toh feedback do!",
+  "messageHi": "English और Sanskrit के भविष्यवाणी पेपर जुड़ गए, अब सारे 6 विषय पूरे हैं। PN AI में माइक से बोलकर सवाल लिख सकते हो और फोटो से सवाल भी पूछ सकते हो। कुछ और जुड़वाना हो तो फ़ीडबैक दो!",
+  "messageEn": "English and Sanskrit Prediction papers are in — all 6 subjects are complete now. In PN AI you can speak your question with the mic and ask from a photo. Want something more added? Send feedback!",
+  "button": "Feedback Do",
+  "buttonHi": "फ़ीडबैक दो",
+  "buttonEn": "Give Feedback",
+  "action": "feedback",
+  "expires": "2027-02-17",
+  "minVersionCode": 32
+ }
 }
